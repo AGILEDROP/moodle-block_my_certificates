@@ -26,7 +26,7 @@
 defined('MOODLE_INTERNAL') || die();
 
 $plugin->component = 'block_my_certificates';
-$plugin->version   = 2026110600;
+$plugin->version   = 2026120200;
 $plugin->requires  = 2024100705;
 $plugin->supported = [405, 503];
 $plugin->dependencies = [
